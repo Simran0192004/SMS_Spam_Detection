@@ -100,15 +100,8 @@ The confusion matrix visualizes:
 - False Positives (Ham incorrectly classified as Spam)
 - False Negatives (Spam incorrectly classified as Ham)
 
-```python
-plt.savefig("confusion_matrix.png")
-```
 
-Then include it in this README:
-
-```markdown
 ![Confusion Matrix](Confusion_Matrix-RandomForestmain.png)
-```
 
 ---
 
